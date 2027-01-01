@@ -1,0 +1,124 @@
+{
+  "defaultGoals": [
+    {
+      "id": "goal-1",
+      "title": "Complete 5 React architecture lessons",
+      "target": 5,
+      "current": 4,
+      "unit": "lessons",
+      "dueLabel": "This week",
+      "completed": false
+    },
+    {
+      "id": "goal-2",
+      "title": "Reach 10 study hours",
+      "target": 10,
+      "current": 7.5,
+      "unit": "hours",
+      "dueLabel": "By Sunday",
+      "completed": false
+    },
+    {
+      "id": "goal-3",
+      "title": "Finish UI/UX Design Systems foundations",
+      "target": 3,
+      "current": 3,
+      "unit": "lessons",
+      "dueLabel": "Completed",
+      "completed": true
+    }
+  ],
+  "upcomingActivities": [
+    {
+      "id": "up-1",
+      "title": "Complete Module 2: State Architecture",
+      "courseId": "react-architecture-mastery",
+      "courseTitle": "React 18 & Modern Frontend Architecture",
+      "dueDate": "2026-12-28",
+      "time": "6:00 PM",
+      "type": "milestone"
+    },
+    {
+      "id": "up-2",
+      "title": "Review Dark Mode Color Tokens",
+      "courseId": "ui-ux-design-systems",
+      "courseTitle": "UI/UX Design Systems with Tailwind & Figma",
+      "dueDate": "2026-12-30",
+      "time": "8:30 PM",
+      "type": "reading"
+    },
+    {
+      "id": "up-3",
+      "title": "Practice Sliding Window Patterns",
+      "courseId": "data-structures-algorithms-js",
+      "courseTitle": "Data Structures & Algorithms in JavaScript",
+      "dueDate": "2027-01-02",
+      "time": "5:00 PM",
+      "type": "practice"
+    },
+    {
+      "id": "up-4",
+      "title": "Weekly Learning Reflection Check-in",
+      "courseId": null,
+      "courseTitle": "Personal Study Plan",
+      "dueDate": "2027-01-03",
+      "time": "10:00 AM",
+      "type": "goal"
+    }
+  ],
+  "baseWeeklyHours": [
+    { "day": "Mon", "hours": 1.2, "lessons": 2 },
+    { "day": "Tue", "hours": 1.8, "lessons": 3 },
+    { "day": "Wed", "hours": 0.9, "lessons": 1 },
+    { "day": "Thu", "hours": 2.1, "lessons": 3 },
+    { "day": "Fri", "hours": 1.5, "lessons": 2 },
+    { "day": "Sat", "hours": 2.4, "lessons": 4 },
+    { "day": "Sun", "hours": 0.8, "lessons": 1 }
+  ],
+  "testimonials": [
+    {
+      "id": "tm-1",
+      "name": "Ananya Krishnan",
+      "role": "Frontend Engineering Intern",
+      "initials": "AK",
+      "quote": "LearnSphere transformed how I track my coursework. Seeing real lesson-by-lesson progress kept me consistent right through my internship prep."
+    },
+    {
+      "id": "tm-2",
+      "name": "Liam Carter",
+      "role": "Junior Product Designer",
+      "initials": "LC",
+      "quote": "The clean interface feels like an actual modern SaaS workspace instead of a cluttered video dump. Zero distractions, crisp analytics."
+    },
+    {
+      "id": "tm-3",
+      "name": "Meera Iyer",
+      "role": "CS Undergraduate",
+      "initials": "MI",
+      "quote": "Being able to organize my enrolled courses, wishlist future tracks, and review weekly study hours made planning my semester effortless."
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-1",
+      "title": "Great momentum!",
+      "message": "You have completed 4 of 10 lessons in React 18 & Modern Frontend Architecture.",
+      "time": "2h ago",
+      "unread": true
+    },
+    {
+      "id": "n-2",
+      "title": "Goal nearly reached",
+      "message": "You are 1 lesson away from hitting your weekly React architecture target.",
+      "time": "1d ago",
+      "unread": true
+    },
+    {
+      "id": "n-3",
+      "title": "Course updated",
+      "message": "Applied AI & Prompt Engineering for Builders added new evaluation rubric notes.",
+      "time": "3d ago",
+      "unread": false
+    }
+  ]
+}

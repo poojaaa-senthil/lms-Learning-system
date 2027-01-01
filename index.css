@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #F4F6FB;
+    color: #172033;
+    @apply dark:bg-navy-950 dark:text-slate-100;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  /* Consistent accessible focus-visible styling */
+  :focus-visible {
+    outline: 2px solid #635BFF;
+    outline-offset: 2px;
+  }
+
+  /* Refined scrollbars */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-slate-300/80 dark:bg-navy-700;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400 dark:bg-navy-600;
+  }
+}
+
+@layer components {
+  .surface-card {
+    @apply rounded-2xl border border-[#E8ECF4] bg-white shadow-soft transition-all duration-200 dark:border-navy-800 dark:bg-navy-900;
+  }
+
+  .surface-card-hover {
+    @apply surface-card hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-card dark:hover:border-brand-500/40;
+  }
+
+  .surface-muted {
+    @apply rounded-xl border border-[#E8ECF4] bg-[#F8FAFD] dark:border-navy-800 dark:bg-navy-800/60;
+  }
+
+  .input-field {
+    @apply w-full rounded-[10px] border border-[#E8ECF4] bg-white px-3.5 py-2.5 text-sm text-[#172033] placeholder-slate-400 transition-all duration-150 focus:border-brand-600 focus:outline-none focus:ring-4 focus:ring-brand-600/10 dark:border-navy-700 dark:bg-navy-900 dark:text-slate-100 dark:placeholder-slate-500 dark:focus:border-brand-400 dark:focus:ring-brand-400/15;
+  }
+
+  .label-text {
+    @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#64748B] dark:text-slate-400;
+  }
+
+  .text-gradient-brand {
+    background: linear-gradient(125deg, #635BFF 0%, #4F46E5 48%, #14B8A6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .hero-mesh {
+    background-image:
+      radial-gradient(ellipse 65% 50% at 82% 20%, rgba(99, 91, 255, 0.11), transparent 70%),
+      radial-gradient(ellipse 50% 45% at 15% 85%, rgba(20, 184, 166, 0.08), transparent 70%);
+  }
+
+  .dark .hero-mesh {
+    background-image:
+      radial-gradient(ellipse 65% 50% at 82% 20%, rgba(99, 91, 255, 0.22), transparent 70%),
+      radial-gradient(ellipse 50% 45% at 15% 85%, rgba(20, 184, 166, 0.14), transparent 70%);
+  }
+
+  .banner-glow {
+    background-color: #10172A;
+    background-image:
+      radial-gradient(ellipse 55% 80% at 92% 10%, rgba(99, 91, 255, 0.34), transparent 65%),
+      radial-gradient(ellipse 40% 60% at 8% 95%, rgba(20, 184, 166, 0.18), transparent 60%);
+  }
+}
+
+/* Smooth page enter transition */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideInRight 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Animated indeterminate progress shimmer helper */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #e8ecf4 25%, #f4f6fb 50%, #e8ecf4 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+.dark .skeleton-shimmer {
+  background: linear-gradient(90deg, #162038 25%, #1e293b 50%, #162038 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-slide-in,
+  .skeleton-shimmer {
+    animation: none;
+  }
+}

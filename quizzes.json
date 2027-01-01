@@ -1,0 +1,582 @@
+[
+  {
+    "courseId": "react-architecture-mastery",
+    "title": "React 18 & Modern Frontend Architecture Assessment",
+    "description": "Validate your understanding of hooks, Context API, memoization, routing, and scalable frontend structure.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 300,
+    "questions": [
+      {
+        "id": "rq-1",
+        "question": "Which hook is best suited for managing complex state transitions with predictable action objects?",
+        "options": ["useState", "useReducer", "useRef", "useId"],
+        "correctIndex": 1,
+        "explanation": "useReducer centralizes complex state logic in a pure reducer function driven by dispatched action objects."
+      },
+      {
+        "id": "rq-2",
+        "question": "What is the primary purpose of returning a cleanup function from useEffect?",
+        "options": [
+          "To trigger an extra immediate re-render",
+          "To persist component state in localStorage",
+          "To cancel subscriptions, timers, or listeners before re-running or unmounting",
+          "To memoize expensive JSX output"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cleanup functions prevent memory leaks and stale callbacks by tearing down timers, listeners, or subscriptions."
+      },
+      {
+        "id": "rq-3",
+        "question": "Which React utility helps avoid recalculating an expensive derived value when unrelated state updates?",
+        "options": ["useMemo", "useLayoutEffect", "createPortal", "StrictMode"],
+        "correctIndex": 0,
+        "explanation": "useMemo caches the result of an expensive computation until one of its listed dependencies changes."
+      },
+      {
+        "id": "rq-4",
+        "question": "Why should custom hooks start with the prefix 'use'?",
+        "options": [
+          "Vite refuses to compile functions without it",
+          "It allows React and linters to enforce the Rules of Hooks",
+          "It automatically caches the hook in sessionStorage",
+          "It runs the hook inside a Web Worker"
+        ],
+        "correctIndex": 1,
+        "explanation": "The 'use' prefix lets React's ESLint plugin and tooling verify that hooks are only called at the top level of React functions."
+      },
+      {
+        "id": "rq-5",
+        "question": "What is the main advantage of splitting large third-party libraries into manual chunks in Vite?",
+        "options": [
+          "It removes the need for React Router",
+          "It improves initial load caching and prevents oversized single JS bundles",
+          "It converts JavaScript to CSS",
+          "It disables browser caching completely"
+        ],
+        "correctIndex": 1,
+        "explanation": "Code splitting lets browsers download smaller chunks in parallel and cache stable vendor dependencies independently."
+      }
+    ]
+  },
+  {
+    "courseId": "ui-ux-design-systems",
+    "title": "UI/UX Design Systems Assessment",
+    "description": "Test your grasp of visual hierarchy, color contrast, spacing scales, and accessible dark mode design.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "uq-1",
+        "question": "Why do modern SaaS design systems commonly follow an 8pt (or 4pt) spacing grid?",
+        "options": [
+          "It limits apps to 8 components per page",
+          "It creates consistent rhythm and scales cleanly across screen densities",
+          "It disables responsive breakpoints",
+          "It forces all buttons to be full width"
+        ],
+        "correctIndex": 1,
+        "explanation": "An 8pt grid gives predictable visual harmony and aligns sharply on both 1x and Retina displays."
+      },
+      {
+        "id": "uq-2",
+        "question": "What is the WCAG AA minimum contrast ratio for normal body text against its background?",
+        "options": ["1.5:1", "2.5:1", "4.5:1", "10:1"],
+        "correctIndex": 2,
+        "explanation": "WCAG AA requires at least a 4.5:1 luminance contrast ratio for standard text to ensure legibility."
+      },
+      {
+        "id": "uq-3",
+        "question": "What makes semantic design tokens preferable to hardcoded hex values inside components?",
+        "options": [
+          "They make CSS files impossible to edit",
+          "They allow seamless theming (like light/dark mode) from a single source of truth",
+          "They remove the need for typography",
+          "They only work in Figma"
+        ],
+        "correctIndex": 1,
+        "explanation": "Semantic tokens describe intent (e.g., surface, accent, muted), making theme switching and maintenance consistent."
+      },
+      {
+        "id": "uq-4",
+        "question": "When designing a dark mode interface, which background approach is generally easier on the eyes?",
+        "options": [
+          "Pure #000000 with pure #FFFFFF glowing borders",
+          "Deep navy/charcoal layers with subtle elevation contrast",
+          "Bright neon gradients on every card",
+          "Low-contrast light grey text on dark grey"
+        ],
+        "correctIndex": 1,
+        "explanation": "Layered dark neutrals/navy reduce halation and preserve depth hierarchy better than harsh pure black."
+      },
+      {
+        "id": "uq-5",
+        "question": "Which layout practice improves mobile responsiveness most effectively?",
+        "options": [
+          "Fixed pixel widths on every container",
+          "Mobile-first fluid grids with progressive breakpoints",
+          "Hiding overflow on the entire viewport",
+          "Disabling touch targets under 100px"
+        ],
+        "correctIndex": 1,
+        "explanation": "Designing mobile-first with fluid grids ensures clean scaling from phones to wide desktops without horizontal overflow."
+      }
+    ]
+  },
+  {
+    "courseId": "data-structures-algorithms-js",
+    "title": "Data Structures & Algorithms in JS Assessment",
+    "description": "Assess your problem-solving mastery across complexity, hash maps, trees, graphs, and DP.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 300,
+    "questions": [
+      {
+        "id": "dq-1",
+        "question": "What is the average time complexity for lookup in a JavaScript Map or plain hash object?",
+        "options": ["O(n²)", "O(n)", "O(log n)", "O(1)"],
+        "correctIndex": 3,
+        "explanation": "Hash-based structures provide constant O(1) average lookup time."
+      },
+      {
+        "id": "dq-2",
+        "question": "Which data structure is primarily used to implement Breadth-First Search (BFS)?",
+        "options": ["Stack (LIFO)", "Queue (FIFO)", "Binary Heap", "Trie"],
+        "correctIndex": 1,
+        "explanation": "BFS explores vertices level by level using a First-In, First-Out queue."
+      },
+      {
+        "id": "dq-3",
+        "question": "What is the time complexity of binary search on a sorted array of size n?",
+        "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+        "correctIndex": 1,
+        "explanation": "Binary search halves the remaining search space on every step, giving O(log n) time."
+      },
+      {
+        "id": "dq-4",
+        "question": "Which algorithmic pattern works best for finding the maximum sum of any contiguous subarray of length k?",
+        "options": ["Sliding Window", "Backtracking", "Topological Sort", "Union Find"],
+        "correctIndex": 0,
+        "explanation": "A fixed-size sliding window updates the sum in O(1) per step for an overall O(n) solution."
+      },
+      {
+        "id": "dq-5",
+        "question": "What is the key benefit of memoization in Dynamic Programming?",
+        "options": [
+          "It sorts the input array automatically",
+          "It caches solutions to overlapping subproblems to avoid redundant work",
+          "It eliminates the need for base cases",
+          "It reduces memory usage to zero"
+        ],
+        "correctIndex": 1,
+        "explanation": "Memoization stores already computed subproblem results, turning exponential recursion into polynomial time."
+      }
+    ]
+  },
+  {
+    "courseId": "python-data-analytics",
+    "title": "Python for Data Analytics Assessment",
+    "description": "Check your knowledge of NumPy, Pandas wrangling, cohort metrics, and analytical visualization.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "pq-1",
+        "question": "Which Pandas method groups rows by a column so you can compute aggregate metrics like mean or sum?",
+        "options": ["df.pivot()", "df.groupby()", "df.drop()", "df.reset_index()"],
+        "correctIndex": 1,
+        "explanation": "df.groupby() splits data into groups and enables aggregation operations such as mean(), sum(), or count()."
+      },
+      {
+        "id": "pq-2",
+        "question": "Why are NumPy arrays faster than standard Python lists for numerical operations?",
+        "options": [
+          "They only store strings",
+          "They use contiguous typed memory and vectorized C-level operations",
+          "They run inside the browser DOM",
+          "They skip arithmetic precision"
+        ],
+        "correctIndex": 1,
+        "explanation": "NumPy stores homogeneous data contiguously and executes operations in compiled vectorized loops."
+      },
+      {
+        "id": "pq-3",
+        "question": "Which method helps inspect missing values across each column in a Pandas DataFrame?",
+        "options": ["df.isna().sum()", "df.head().plot()", "df.copy()", "df.sort_index()"],
+        "correctIndex": 0,
+        "explanation": "df.isna().sum() returns the count of NaN/missing entries in every column."
+      },
+      {
+        "id": "pq-4",
+        "question": "What does cohort analysis primarily help teams measure?",
+        "options": [
+          "CPU clock speed",
+          "How retention or behavior changes over time for groups sharing a start date",
+          "CSS specificity",
+          "Database password strength"
+        ],
+        "correctIndex": 1,
+        "explanation": "Cohorts group users by acquisition period to accurately reveal retention trends over time."
+      },
+      {
+        "id": "pq-5",
+        "question": "Which chart type is best suited for showing a continuous trend across days or months?",
+        "options": ["Pie chart", "Line or Area chart", "Gauge chart", "Radar chart"],
+        "correctIndex": 1,
+        "explanation": "Line and area charts clearly communicate continuous progression and rate of change over time."
+      }
+    ]
+  },
+  {
+    "courseId": "typescript-for-react",
+    "title": "TypeScript Essentials for React Assessment",
+    "description": "Verify your skills with generics, discriminated unions, typed hooks, and type narrowing.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "tq-1",
+        "question": "What advantage do generics provide in TypeScript?",
+        "options": [
+          "They disable type checking at compile time",
+          "They let functions and types remain reusable while preserving type safety",
+          "They make JavaScript bundles smaller automatically",
+          "They replace async/await"
+        ],
+        "correctIndex": 1,
+        "explanation": "Generics parameterize types so reusable utilities preserve exact caller type information."
+      },
+      {
+        "id": "tq-2",
+        "question": "Which utility type constructs a new type with all properties of T marked optional?",
+        "options": ["Required<T>", "Readonly<T>", "Partial<T>", "Pick<T, K>"],
+        "correctIndex": 2,
+        "explanation": "Partial<T> turns every property of T into an optional property."
+      },
+      {
+        "id": "tq-3",
+        "question": "How does TypeScript narrow a union type like `string | number` inside a conditional?",
+        "options": [
+          "Using typeof / instanceof / equality type guards",
+          "Using console.log()",
+          "Using try/catch blocks only",
+          "By converting everything to `any`"
+        ],
+        "correctIndex": 0,
+        "explanation": "Control-flow checks like typeof x === 'string' allow TypeScript to narrow the type inside that branch."
+      },
+      {
+        "id": "tq-4",
+        "question": "Which type is safer than `any` when the value shape is not yet known?",
+        "options": ["object", "unknown", "never", "void"],
+        "correctIndex": 1,
+        "explanation": "unknown forces callers to narrow or validate the value before using properties on it."
+      },
+      {
+        "id": "tq-5",
+        "question": "What is a common pattern for typing async UI states cleanly?",
+        "options": [
+          "Five unrelated booleans",
+          "Discriminated unions keyed by a `status` field",
+          "Using `eval()`",
+          "Storing types inside CSS"
+        ],
+        "correctIndex": 1,
+        "explanation": "Discriminated unions eliminate impossible states (e.g., loading and error simultaneously)."
+      }
+    ]
+  },
+  {
+    "courseId": "modern-javascript-es6",
+    "title": "Modern JavaScript (ES6+) Assessment",
+    "description": "Test core mechanics including closures, promises, array methods, and the event loop.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "jq-1",
+        "question": "What is a closure in JavaScript?",
+        "options": [
+          "A syntax error in a for loop",
+          "A function bundled with references to its surrounding lexical environment",
+          "A method to close the browser tab",
+          "An immutable array clone"
+        ],
+        "correctIndex": 1,
+        "explanation": "Closures allow inner functions to retain access to outer scope variables even after the outer function returns."
+      },
+      {
+        "id": "jq-2",
+        "question": "Which queue has higher priority in the JavaScript event loop?",
+        "options": ["Macrotask queue (setTimeout)", "Microtask queue (Promise.then)", "Animation queue", "Network queue"],
+        "correctIndex": 1,
+        "explanation": "After each task, the event loop drains the microtask queue (Promises) before running the next macrotask."
+      },
+      {
+        "id": "jq-3",
+        "question": "Which array method returns a new array containing only elements that pass a predicate test?",
+        "options": ["forEach()", "filter()", "reduce()", "push()"],
+        "correctIndex": 1,
+        "explanation": "filter() produces a shallow new array with every element matching the callback's truthy return value."
+      },
+      {
+        "id": "jq-4",
+        "question": "What must be used before storing a JavaScript object inside localStorage?",
+        "options": ["Object.freeze()", "JSON.stringify()", "Array.from()", "parseInt()"],
+        "correctIndex": 1,
+        "explanation": "localStorage only stores string key/value pairs, so objects must be serialized via JSON.stringify()."
+      },
+      {
+        "id": "jq-5",
+        "question": "Which keyword declares a block-scoped variable whose binding cannot be reassigned?",
+        "options": ["var", "const", "global", "let"],
+        "correctIndex": 1,
+        "explanation": "const is block-scoped and forbids reassigning the variable binding."
+      }
+    ]
+  },
+  {
+    "courseId": "cloud-fundamentals-devops",
+    "title": "Cloud Computing & DevOps Assessment",
+    "description": "Assess your understanding of containers, CI/CD automation, hosting, and observability.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "cq-1",
+        "question": "Which cloud service model provides ready-to-use software over the internet managed entirely by the provider?",
+        "options": ["IaaS", "PaaS", "SaaS", "Bare Metal"],
+        "correctIndex": 2,
+        "explanation": "Software as a Service (SaaS) delivers fully managed applications directly to end users."
+      },
+      {
+        "id": "cq-2",
+        "question": "What is the main benefit of Docker containers?",
+        "options": [
+          "They replace version control",
+          "They package an app and its dependencies for consistent environments",
+          "They increase manual deployment steps",
+          "They remove the need for automated testing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Containers ensure apps run identically across developer machines, CI runners, and production servers."
+      },
+      {
+        "id": "cq-3",
+        "question": "What does CI stand for in CI/CD?",
+        "options": ["Container Indexing", "Continuous Integration", "Cloud Isolation", "Code Inheritance"],
+        "correctIndex": 1,
+        "explanation": "Continuous Integration automatically builds and tests code changes as developers merge them."
+      },
+      {
+        "id": "cq-4",
+        "question": "Why are static frontend assets commonly served through a CDN?",
+        "options": [
+          "To force all requests to one server",
+          "To cache content geographically close to users and lower latency",
+          "To store relational SQL tables",
+          "To disable HTTPS"
+        ],
+        "correctIndex": 1,
+        "explanation": "Edge CDNs reduce round-trip latency and offload traffic from origin servers."
+      },
+      {
+        "id": "cq-5",
+        "question": "What are the three core pillars of observability?",
+        "options": [
+          "HTML, CSS, JS",
+          "Logs, Metrics, and Traces",
+          "CPU, RAM, Disk",
+          "Git, Docker, npm"
+        ],
+        "correctIndex": 1,
+        "explanation": "Logs, metrics, and distributed traces work together to explain system behavior and pinpoint issues."
+      }
+    ]
+  },
+  {
+    "courseId": "applied-ai-product-builders",
+    "title": "Applied AI & Prompt Engineering Assessment",
+    "description": "Validate practical AI application design, structured prompting, RAG, and evaluation concepts.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "aq-1",
+        "question": "What problem does Retrieval-Augmented Generation (RAG) primarily reduce?",
+        "options": [
+          "CSS layout shifts",
+          "Outdated or unsupported factual answers (hallucinations)",
+          "Browser cookie limits",
+          "Slow DOM reconciliation"
+        ],
+        "correctIndex": 1,
+        "explanation": "RAG grounds model outputs with relevant retrieved documents at query time."
+      },
+      {
+        "id": "aq-2",
+        "question": "Why is defining a clear output schema helpful in structured prompting?",
+        "options": [
+          "It makes prompts longer for no reason",
+          "It makes responses more reliable and easier for applications to parse",
+          "It eliminates the need to evaluate outputs",
+          "It removes latency completely"
+        ],
+        "correctIndex": 1,
+        "explanation": "Explicit schemas constrain formatting so downstream code can consume responses predictably."
+      },
+      {
+        "id": "aq-3",
+        "question": "What is the purpose of an evaluation rubric for an AI feature?",
+        "options": [
+          "To replace user feedback forever",
+          "To systematically measure quality, accuracy, and regressions across prompt changes",
+          "To compress images",
+          "To encrypt local storage"
+        ],
+        "correctIndex": 1,
+        "explanation": "Evaluation sets and rubrics turn prompt tuning into measurable engineering instead of guesswork."
+      },
+      {
+        "id": "aq-4",
+        "question": "Which UX pattern builds user trust in AI-assisted features?",
+        "options": [
+          "Hiding sources and presenting guesses as absolute facts",
+          "Showing clear transparency, citations, and easy human override",
+          "Auto-deleting user input immediately",
+          "Blocking undo actions"
+        ],
+        "correctIndex": 1,
+        "explanation": "Transparent AI interfaces let users verify claims and stay in control of final actions."
+      },
+      {
+        "id": "aq-5",
+        "question": "Why should sensitive credentials never be placed inside frontend prompts or client bundles?",
+        "options": [
+          "Browsers ignore API keys",
+          "Client-side code is publicly inspectable by anyone",
+          "It disables dark mode",
+          "It breaks React routing"
+        ],
+        "correctIndex": 1,
+        "explanation": "Anything shipped to the browser can be extracted and abused by end users."
+      }
+    ]
+  },
+  {
+    "courseId": "product-management-analytics",
+    "title": "Product Strategy & SaaS Metrics Assessment",
+    "description": "Test your grasp of user discovery, RICE prioritization, retention cohorts, and roadmapping.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "pmq-1",
+        "question": "What does the 'E' stand for in the RICE prioritization framework?",
+        "options": ["Emotion", "Effort", "Revenue", "Engagement"],
+        "correctIndex": 1,
+        "explanation": "RICE stands for Reach, Impact, Confidence, and Effort."
+      },
+      {
+        "id": "pmq-2",
+        "question": "What is a North Star Metric?",
+        "options": [
+          "A vanity social media follower count",
+          "A single core metric that captures the value customers receive and drives sustainable growth",
+          "Number of meetings per sprint",
+          "Total lines of code shipped"
+        ],
+        "correctIndex": 1,
+        "explanation": "A strong North Star Metric aligns teams around long-term customer value delivery."
+      },
+      {
+        "id": "pmq-3",
+        "question": "Why are user discovery interviews most valuable before writing code?",
+        "options": [
+          "To validate whether the problem is real and urgent before investing engineering effort",
+          "To collect color palette suggestions only",
+          "To finalize SQL indexes",
+          "To avoid building prototypes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Early discovery prevents teams from building well-crafted solutions to non-existent problems."
+      },
+      {
+        "id": "pmq-4",
+        "question": "What does an outcome-driven roadmap emphasize?",
+        "options": [
+          "Fixed feature lists with rigid dates",
+          "Problems to solve and measurable goals rather than just output lists",
+          "Only visual mockups",
+          "Ignoring customer metrics"
+        ],
+        "correctIndex": 1,
+        "explanation": "Outcome-driven roadmaps give teams flexibility to choose the best solution for a clear objective."
+      },
+      {
+        "id": "pmq-5",
+        "question": "Which metric best indicates whether users keep coming back after signing up?",
+        "options": ["Page bounce color", "Cohort Retention Rate", "CSS bundle size", "Initial signup count alone"],
+        "correctIndex": 1,
+        "explanation": "Retention cohorts reveal true product stickiness beyond initial acquisition spikes."
+      }
+    ]
+  },
+  {
+    "courseId": "sql-database-design",
+    "title": "SQL Mastery & Relational Design Assessment",
+    "description": "Assess your skills across normalization, joins, CTEs, window functions, and indexing.",
+    "passPercentage": 70,
+    "timeLimitSeconds": 240,
+    "questions": [
+      {
+        "id": "sq-1",
+        "question": "What is the primary goal of database normalization (1NF–3NF)?",
+        "options": [
+          "To duplicate every column across tables",
+          "To reduce data redundancy and prevent update anomalies",
+          "To remove all primary keys",
+          "To disable foreign key constraints"
+        ],
+        "correctIndex": 1,
+        "explanation": "Normalization organizes relational schemas so each fact lives in one place consistently."
+      },
+      {
+        "id": "sq-2",
+        "question": "Which SQL feature computes rankings or running totals across rows without collapsing the result set?",
+        "options": ["GROUP BY", "Window Functions (OVER)", "DELETE", "TRUNCATE"],
+        "correctIndex": 1,
+        "explanation": "Window functions preserve individual rows while evaluating aggregates across a related partition."
+      },
+      {
+        "id": "sq-3",
+        "question": "What does a LEFT JOIN return?",
+        "options": [
+          "Only rows matching in both tables",
+          "All rows from the left table plus matching rows from the right table (or NULLs)",
+          "Only unmatched rows from the right table",
+          "A Cartesian product of both tables"
+        ],
+        "correctIndex": 1,
+        "explanation": "LEFT JOIN keeps every row from the left table regardless of whether a match exists on the right."
+      },
+      {
+        "id": "sq-4",
+        "question": "What is the main trade-off of adding many indexes to a write-heavy table?",
+        "options": [
+          "Reads become slower and writes faster",
+          "Reads can be much faster, while inserts/updates carry extra index maintenance overhead",
+          "Indexes delete table backups",
+          "Indexes disable SQL transactions"
+        ],
+        "correctIndex": 1,
+        "explanation": "Each index must be updated on INSERT/UPDATE/DELETE, trading write overhead for faster lookups."
+      },
+      {
+        "id": "sq-5",
+        "question": "Which property of ACID ensures a transaction either completes fully or leaves the database unchanged?",
+        "options": ["Atomicity", "Concurrency", "Elasticity", "Sharding"],
+        "correctIndex": 0,
+        "explanation": "Atomicity guarantees all-or-nothing execution for relational transactions."
+      }
+    ]
+  }
+]

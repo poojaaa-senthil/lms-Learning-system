@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "react-architecture-mastery",
+    "title": "React 18 & Modern Frontend Architecture",
+    "subtitle": "Build scalable, maintainable single-page apps with hooks, context, patterns, and performance tuning.",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "rating": 4.9,
+    "reviewsCount": 1420,
+    "studentsCount": 18450,
+    "durationHours": 14.5,
+    "price": 0,
+    "isFeatured": true,
+    "theme": "indigo",
+    "icon": "Code2",
+    "codeSnippet": "const [state, dispatch] = useReducer(reducer, init);",
+    "updatedAt": "2026-11-15",
+    "language": "English",
+    "instructor": {
+      "name": "Priya Nair",
+      "role": "Staff Frontend Engineer",
+      "initials": "PN",
+      "bio": "10+ years building high-traffic design systems and React applications at SaaS startups."
+    },
+    "skills": [
+      "React Hooks",
+      "Context API",
+      "Component Composition",
+      "Performance Optimization",
+      "State Machines"
+    ],
+    "prerequisites": [
+      "Solid JavaScript ES6+ fundamentals",
+      "Basic HTML and CSS layout skills"
+    ],
+    "lessons": [
+      {
+        "id": "r-1",
+        "title": "Component Thinking & Composition Patterns",
+        "module": "Module 1: Foundations",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Component Thinking & Composition Patterns\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-2",
+        "title": "Deep Dive into useState & useEffect Lifecycles",
+        "module": "Module 1: Foundations",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Deep Dive into useState & useEffect Lifecycles\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-3",
+        "title": "Building Reusable Custom Hooks",
+        "module": "Module 1: Foundations",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Building Reusable Custom Hooks\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-4",
+        "title": "Scalable State with Context API & useReducer",
+        "module": "Module 2: State Architecture",
+        "durationMin": 75,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Scalable State with Context API & useReducer\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-5",
+        "title": "Avoiding Unnecessary Re-renders with Memoization",
+        "module": "Module 2: State Architecture",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Avoiding Unnecessary Re-renders with Memoization\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-6",
+        "title": "Client-Side Routing & Protected Layouts",
+        "module": "Module 3: Routing & UX",
+        "durationMin": 70,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Client-Side Routing & Protected Layouts\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-7",
+        "title": "Forms, Validation & Accessible UI States",
+        "module": "Module 3: Routing & UX",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Forms, Validation & Accessible UI States\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-8",
+        "title": "Error Boundaries, Loading Skeletons & Empty States",
+        "module": "Module 3: Routing & UX",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Error Boundaries, Loading Skeletons & Empty States\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-9",
+        "title": "Folder Architecture for Growing Frontend Teams",
+        "module": "Module 4: Production Readiness",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Folder Architecture for Growing Frontend Teams\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "r-10",
+        "title": "Bundle Analysis & Vite Build Optimization",
+        "module": "Module 4: Production Readiness",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Bundle Analysis & Vite Build Optimization\" inside React 18 & Modern Frontend Architecture. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "ui-ux-design-systems",
+    "title": "UI/UX Design Systems with Tailwind & Figma",
+    "subtitle": "Craft crisp SaaS interfaces, accessible color tokens, responsive grids, and cohesive component libraries.",
+    "category": "UI/UX Design",
+    "level": "Beginner",
+    "rating": 4.8,
+    "reviewsCount": 980,
+    "studentsCount": 14120,
+    "durationHours": 11,
+    "price": 49,
+    "isFeatured": true,
+    "theme": "teal",
+    "icon": "Palette",
+    "codeSnippet": "tokens: { radius: '1rem', accent: '#14b8a6' }",
+    "updatedAt": "2026-10-28",
+    "language": "English",
+    "instructor": {
+      "name": "Daniel Brooks",
+      "role": "Principal Product Designer",
+      "initials": "DB",
+      "bio": "Design lead specializing in EdTech and B2B analytics products with accessible design systems."
+    },
+    "skills": [
+      "Visual Hierarchy",
+      "Design Tokens",
+      "Responsive Grids",
+      "WCAG Accessibility",
+      "Dark Mode Design"
+    ],
+    "prerequisites": [
+      "No prior design tool experience required",
+      "Curiosity for clean product interfaces"
+    ],
+    "lessons": [
+      {
+        "id": "u-1",
+        "title": "Core Principles of Modern SaaS Layout",
+        "module": "Module 1: Visual Fundamentals",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Core Principles of Modern SaaS Layout\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-2",
+        "title": "Typography Scales & Readability Systems",
+        "module": "Module 1: Visual Fundamentals",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Typography Scales & Readability Systems\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-3",
+        "title": "Color Theory, Contrast & Semantic Tokens",
+        "module": "Module 1: Visual Fundamentals",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Color Theory, Contrast & Semantic Tokens\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-4",
+        "title": "Spacing Rhythms & 8pt Grid Architecture",
+        "module": "Module 2: Systems Thinking",
+        "durationMin": 40,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Spacing Rhythms & 8pt Grid Architecture\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-5",
+        "title": "Designing Light & Dark Mode Palettes",
+        "module": "Module 2: Systems Thinking",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Designing Light & Dark Mode Palettes\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-6",
+        "title": "Card Patterns, Tables & Data Density",
+        "module": "Module 3: Product Patterns",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Card Patterns, Tables & Data Density\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-7",
+        "title": "Micro-interactions & Meaningful Motion",
+        "module": "Module 3: Product Patterns",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Micro-interactions & Meaningful Motion\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "u-8",
+        "title": "Mobile-First Navigation & Responsive Auditing",
+        "module": "Module 3: Product Patterns",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Mobile-First Navigation & Responsive Auditing\" inside UI/UX Design Systems with Tailwind & Figma. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "data-structures-algorithms-js",
+    "title": "Data Structures & Algorithms in JavaScript",
+    "subtitle": "Master arrays, trees, graphs, dynamic programming, and interview problem-solving strategies in ES6+.",
+    "category": "Computer Science",
+    "level": "Intermediate",
+    "rating": 4.9,
+    "reviewsCount": 2150,
+    "studentsCount": 25800,
+    "durationHours": 18,
+    "price": 59,
+    "isFeatured": true,
+    "theme": "navy",
+    "icon": "Binary",
+    "codeSnippet": "function bfs(graph, start) { const q = [start]; }",
+    "updatedAt": "2026-12-01",
+    "language": "English",
+    "instructor": {
+      "name": "Arjun Mehta",
+      "role": "Senior Software Engineer",
+      "initials": "AM",
+      "bio": "Former competitive programmer mentoring internship candidates across frontend and full-stack tracks."
+    },
+    "skills": [
+      "Big-O Analysis",
+      "Hash Maps",
+      "Recursion",
+      "Trees & Graphs",
+      "Dynamic Programming"
+    ],
+    "prerequisites": [
+      "Working knowledge of JavaScript loops, functions, and objects"
+    ],
+    "lessons": [
+      {
+        "id": "d-1",
+        "title": "Time & Space Complexity with Big-O Notation",
+        "module": "Module 1: Foundations",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Time & Space Complexity with Big-O Notation\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-2",
+        "title": "Arrays, Two Pointers & Sliding Window",
+        "module": "Module 1: Foundations",
+        "durationMin": 70,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Arrays, Two Pointers & Sliding Window\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-3",
+        "title": "Hash Maps, Sets & Frequency Counters",
+        "module": "Module 2: Linear Structures",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Hash Maps, Sets & Frequency Counters\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-4",
+        "title": "Linked Lists, Stacks & Queues",
+        "module": "Module 2: Linear Structures",
+        "durationMin": 75,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Linked Lists, Stacks & Queues\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-5",
+        "title": "Recursion & Backtracking Mental Models",
+        "module": "Module 3: Non-Linear Structures",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Recursion & Backtracking Mental Models\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-6",
+        "title": "Binary Trees, Traversals & BST Operations",
+        "module": "Module 3: Non-Linear Structures",
+        "durationMin": 80,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Binary Trees, Traversals & BST Operations\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-7",
+        "title": "Graph Representations, BFS & DFS",
+        "module": "Module 3: Non-Linear Structures",
+        "durationMin": 75,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Graph Representations, BFS & DFS\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-8",
+        "title": "Sorting, Searching & Greedy Patterns",
+        "module": "Module 4: Problem Solving",
+        "durationMin": 70,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Sorting, Searching & Greedy Patterns\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-9",
+        "title": "Intro to Dynamic Programming & Memoization",
+        "module": "Module 4: Problem Solving",
+        "durationMin": 85,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Intro to Dynamic Programming & Memoization\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "d-10",
+        "title": "Frontend Interview Patterns Walkthrough",
+        "module": "Module 4: Problem Solving",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Frontend Interview Patterns Walkthrough\" inside Data Structures & Algorithms in JavaScript. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "python-data-analytics",
+    "title": "Python for Data Analytics & Visualization",
+    "subtitle": "Turn raw datasets into clear business insights using NumPy, Pandas, exploratory analysis, and dashboards.",
+    "category": "Data Science",
+    "level": "Beginner",
+    "rating": 4.7,
+    "reviewsCount": 1130,
+    "studentsCount": 19300,
+    "durationHours": 13.5,
+    "price": 0,
+    "isFeatured": true,
+    "theme": "slate",
+    "icon": "BarChart3",
+    "codeSnippet": "df.groupby('cohort')['completion'].mean()",
+    "updatedAt": "2026-10-12",
+    "language": "English",
+    "instructor": {
+      "name": "Dr. Kavya Raman",
+      "role": "Lead Data Scientist",
+      "initials": "KR",
+      "bio": "Educator and analytics advisor focused on turning messy operational datasets into actionable decisions."
+    },
+    "skills": [
+      "Python",
+      "Pandas",
+      "Data Cleaning",
+      "Exploratory Analysis",
+      "Storytelling with Data"
+    ],
+    "prerequisites": [
+      "Basic spreadsheet familiarity",
+      "No prior Python required"
+    ],
+    "lessons": [
+      {
+        "id": "p-1",
+        "title": "Python Essentials for Analytical Workflows",
+        "module": "Module 1: Setup & Syntax",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Python Essentials for Analytical Workflows\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-2",
+        "title": "Working with NumPy Arrays & Vectorization",
+        "module": "Module 1: Setup & Syntax",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Working with NumPy Arrays & Vectorization\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-3",
+        "title": "Pandas DataFrames, Filtering & Grouping",
+        "module": "Module 2: Data Wrangling",
+        "durationMin": 75,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Pandas DataFrames, Filtering & Grouping\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-4",
+        "title": "Handling Missing Data & Outliers",
+        "module": "Module 2: Data Wrangling",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Handling Missing Data & Outliers\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-5",
+        "title": "Joining, Reshaping & Time-Series Basics",
+        "module": "Module 2: Data Wrangling",
+        "durationMin": 70,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Joining, Reshaping & Time-Series Basics\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-6",
+        "title": "Descriptive Statistics & Cohort Metrics",
+        "module": "Module 3: Analysis",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Descriptive Statistics & Cohort Metrics\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-7",
+        "title": "Designing Clear Analytical Charts",
+        "module": "Module 3: Analysis",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Designing Clear Analytical Charts\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "p-8",
+        "title": "Presenting Insights to Stakeholders",
+        "module": "Module 3: Analysis",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Presenting Insights to Stakeholders\" inside Python for Data Analytics & Visualization. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "typescript-for-react",
+    "title": "TypeScript Essentials for React Developers",
+    "subtitle": "Eliminate runtime bugs with strong typing for props, hooks, generics, API payloads, and context stores.",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "reviewsCount": 860,
+    "studentsCount": 12400,
+    "durationHours": 9.5,
+    "price": 39,
+    "isFeatured": false,
+    "theme": "indigo",
+    "icon": "FileCode2",
+    "codeSnippet": "type AsyncState<T> = { data: T | null; ok: boolean };",
+    "updatedAt": "2026-11-20",
+    "language": "English",
+    "instructor": {
+      "name": "Marcus Chen",
+      "role": "Senior Frontend Architect",
+      "initials": "MC",
+      "bio": "Helps JavaScript teams migrate codebases to pragmatic, readable TypeScript."
+    },
+    "skills": [
+      "Type Inference",
+      "Generics",
+      "Discriminated Unions",
+      "Typed Hooks",
+      "Utility Types"
+    ],
+    "prerequisites": [
+      "Experience building React apps with JavaScript ES6+"
+    ],
+    "lessons": [
+      {
+        "id": "t-1",
+        "title": "Type Inference, Interfaces & Type Aliases",
+        "module": "Module 1: Core Types",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Type Inference, Interfaces & Type Aliases\" inside TypeScript Essentials for React Developers. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "t-2",
+        "title": "Union Types, Narrowing & Type Guards",
+        "module": "Module 1: Core Types",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Union Types, Narrowing & Type Guards\" inside TypeScript Essentials for React Developers. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "t-3",
+        "title": "Generics & Reusable Utility Types",
+        "module": "Module 2: Advanced Types",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Generics & Reusable Utility Types\" inside TypeScript Essentials for React Developers. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "t-4",
+        "title": "Typing Component Props, Events & Refs",
+        "module": "Module 2: Advanced Types",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Typing Component Props, Events & Refs\" inside TypeScript Essentials for React Developers. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "t-5",
+        "title": "Typed Context API & Custom Hooks",
+        "module": "Module 3: React Patterns",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Typed Context API & Custom Hooks\" inside TypeScript Essentials for React Developers. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "t-6",
+        "title": "Gradual Migration Strategies for Teams",
+        "module": "Module 3: React Patterns",
+        "durationMin": 40,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Gradual Migration Strategies for Teams\" inside TypeScript Essentials for React Developers. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "modern-javascript-es6",
+    "title": "Modern JavaScript (ES6+) Deep Dive",
+    "subtitle": "Strengthen your core JS mastery: closures, async/await, prototypes, event loop, and functional array methods.",
+    "category": "Web Development",
+    "level": "Beginner",
+    "rating": 4.9,
+    "reviewsCount": 2640,
+    "studentsCount": 31200,
+    "durationHours": 12,
+    "price": 0,
+    "isFeatured": false,
+    "theme": "navy",
+    "icon": "Terminal",
+    "codeSnippet": "const active = users.filter(u => u.isActive);",
+    "updatedAt": "2026-09-30",
+    "language": "English",
+    "instructor": {
+      "name": "Elena Alvarez",
+      "role": "Developer Educator",
+      "initials": "EA",
+      "bio": "Passionate about demystifying JavaScript internals with clear mental models and live examples."
+    },
+    "skills": [
+      "Closures",
+      "Promises & Async/Await",
+      "ES Modules",
+      "DOM APIs",
+      "Functional Methods"
+    ],
+    "prerequisites": [
+      "Basic familiarity with HTML and programming concepts"
+    ],
+    "lessons": [
+      {
+        "id": "j-1",
+        "title": "Execution Context, Scope & Hoisting",
+        "module": "Module 1: Core Mechanics",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Execution Context, Scope & Hoisting\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-2",
+        "title": "Closures & Lexical Environments in Practice",
+        "module": "Module 1: Core Mechanics",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Closures & Lexical Environments in Practice\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-3",
+        "title": "Destructuring, Spread & ES Modules",
+        "module": "Module 2: Modern Syntax",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Destructuring, Spread & ES Modules\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-4",
+        "title": "Map, Filter, Reduce & Immutability",
+        "module": "Module 2: Modern Syntax",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Map, Filter, Reduce & Immutability\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-5",
+        "title": "The Event Loop, Microtasks & Macrotasks",
+        "module": "Module 3: Async JS",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"The Event Loop, Microtasks & Macrotasks\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-6",
+        "title": "Promises, Async/Await & Error Handling",
+        "module": "Module 3: Async JS",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Promises, Async/Await & Error Handling\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-7",
+        "title": "Browser Storage, Fetch & JSON Serialization",
+        "module": "Module 3: Async JS",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Browser Storage, Fetch & JSON Serialization\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "j-8",
+        "title": "Clean Code Habits for Frontend Projects",
+        "module": "Module 3: Async JS",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Clean Code Habits for Frontend Projects\" inside Modern JavaScript (ES6+) Deep Dive. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "cloud-fundamentals-devops",
+    "title": "Cloud Computing & DevOps Foundations",
+    "subtitle": "Understand containers, CI/CD pipelines, cloud networking, infrastructure as code, and deployment workflows.",
+    "category": "Cloud & DevOps",
+    "level": "Beginner",
+    "rating": 4.6,
+    "reviewsCount": 710,
+    "studentsCount": 10850,
+    "durationHours": 10.5,
+    "price": 45,
+    "isFeatured": false,
+    "theme": "teal",
+    "icon": "Cloud",
+    "codeSnippet": "deploy: build -> test -> preview -> prod",
+    "updatedAt": "2026-11-02",
+    "language": "English",
+    "instructor": {
+      "name": "Rohan Kulkarni",
+      "role": "Platform Engineer",
+      "initials": "RK",
+      "bio": "Designs automated release pipelines and resilient cloud infrastructure for SaaS platforms."
+    },
+    "skills": [
+      "Docker Basics",
+      "CI/CD Pipelines",
+      "Cloud Architecture",
+      "Observability",
+      "Security Basics"
+    ],
+    "prerequisites": [
+      "Basic command line usage",
+      "Understanding of Git workflows"
+    ],
+    "lessons": [
+      {
+        "id": "c-1",
+        "title": "Cloud Service Models: IaaS, PaaS & SaaS",
+        "module": "Module 1: Cloud Basics",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Cloud Service Models: IaaS, PaaS & SaaS\" inside Cloud Computing & DevOps Foundations. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "c-2",
+        "title": "Networking Fundamentals & DNS Routing",
+        "module": "Module 1: Cloud Basics",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Networking Fundamentals & DNS Routing\" inside Cloud Computing & DevOps Foundations. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "c-3",
+        "title": "Containerization Fundamentals with Docker",
+        "module": "Module 2: Containers & CI",
+        "durationMin": 70,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Containerization Fundamentals with Docker\" inside Cloud Computing & DevOps Foundations. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "c-4",
+        "title": "Automated Builds & Testing Pipelines",
+        "module": "Module 2: Containers & CI",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Automated Builds & Testing Pipelines\" inside Cloud Computing & DevOps Foundations. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "c-5",
+        "title": "Static Hosting, Edge CDNs & Rollbacks",
+        "module": "Module 3: Deployment",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Static Hosting, Edge CDNs & Rollbacks\" inside Cloud Computing & DevOps Foundations. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "c-6",
+        "title": "Monitoring, Logs & Reliability Basics",
+        "module": "Module 3: Deployment",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Monitoring, Logs & Reliability Basics\" inside Cloud Computing & DevOps Foundations. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "applied-ai-product-builders",
+    "title": "Applied AI & Prompt Engineering for Builders",
+    "subtitle": "Integrate practical AI workflows, structured evaluation, and responsible design into modern applications.",
+    "category": "Artificial Intelligence",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "reviewsCount": 920,
+    "studentsCount": 16500,
+    "durationHours": 8.5,
+    "price": 55,
+    "isFeatured": false,
+    "theme": "indigo",
+    "icon": "Sparkles",
+    "codeSnippet": "evaluate(prompt, rubric, benchmarkSet)",
+    "updatedAt": "2026-12-08",
+    "language": "English",
+    "instructor": {
+      "name": "Nisha Subramanian",
+      "role": "Applied AI Lead",
+      "initials": "NS",
+      "bio": "Leads product engineering teams shipping trustworthy, human-centered AI features."
+    },
+    "skills": [
+      "Structured Prompting",
+      "Evaluation Rubrics",
+      "RAG Concepts",
+      "AI UX Patterns",
+      "Safety Guardrails"
+    ],
+    "prerequisites": [
+      "Comfort with basic web concepts or Python scripting"
+    ],
+    "lessons": [
+      {
+        "id": "a-1",
+        "title": "How Modern Foundation Models Work",
+        "module": "Module 1: Concepts",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"How Modern Foundation Models Work\" inside Applied AI & Prompt Engineering for Builders. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "a-2",
+        "title": "Reliable Structured Prompting Techniques",
+        "module": "Module 1: Concepts",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Reliable Structured Prompting Techniques\" inside Applied AI & Prompt Engineering for Builders. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "a-3",
+        "title": "Retrieval-Augmented Generation Overview",
+        "module": "Module 2: Architecture",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Retrieval-Augmented Generation Overview\" inside Applied AI & Prompt Engineering for Builders. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "a-4",
+        "title": "Designing Transparent AI Interfaces",
+        "module": "Module 2: Architecture",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Designing Transparent AI Interfaces\" inside Applied AI & Prompt Engineering for Builders. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "a-5",
+        "title": "Evaluation Loops & Hallucination Mitigation",
+        "module": "Module 3: Quality",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Evaluation Loops & Hallucination Mitigation\" inside Applied AI & Prompt Engineering for Builders. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "a-6",
+        "title": "Privacy, Ethics & Responsible Deployment",
+        "module": "Module 3: Quality",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Privacy, Ethics & Responsible Deployment\" inside Applied AI & Prompt Engineering for Builders. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "product-management-analytics",
+    "title": "Product Strategy & SaaS Metrics",
+    "subtitle": "Learn user discovery, roadmap prioritization, retention cohorts, and KPI framing for technology products.",
+    "category": "Product & Business",
+    "level": "Beginner",
+    "rating": 4.7,
+    "reviewsCount": 540,
+    "studentsCount": 8900,
+    "durationHours": 7.5,
+    "price": 35,
+    "isFeatured": false,
+    "theme": "slate",
+    "icon": "Target",
+    "codeSnippet": "retention = activeWeek4 / cohortSignups",
+    "updatedAt": "2026-09-18",
+    "language": "English",
+    "instructor": {
+      "name": "Sarah Jenkins",
+      "role": "VP of Product",
+      "initials": "SJ",
+      "bio": "Advises early-stage EdTech and SaaS founders on product-led growth and customer discovery."
+    },
+    "skills": [
+      "User Research",
+      "North Star Metrics",
+      "Prioritization Frameworks",
+      "Cohort Analysis",
+      "Roadmapping"
+    ],
+    "prerequisites": [
+      "No prior product management experience required"
+    ],
+    "lessons": [
+      {
+        "id": "pm-1",
+        "title": "Problem Framing & User Discovery Interviews",
+        "module": "Module 1: Discovery",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Problem Framing & User Discovery Interviews\" inside Product Strategy & SaaS Metrics. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "pm-2",
+        "title": "Defining North Star & Leading Indicators",
+        "module": "Module 1: Discovery",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Defining North Star & Leading Indicators\" inside Product Strategy & SaaS Metrics. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "pm-3",
+        "title": "Prioritization with RICE & Impact Mapping",
+        "module": "Module 2: Strategy",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Prioritization with RICE & Impact Mapping\" inside Product Strategy & SaaS Metrics. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "pm-4",
+        "title": "Funnel Diagnostics & Retention Cohorts",
+        "module": "Module 2: Strategy",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Funnel Diagnostics & Retention Cohorts\" inside Product Strategy & SaaS Metrics. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "pm-5",
+        "title": "Outcome-Driven Roadmaps & Stakeholder Alignment",
+        "module": "Module 3: Execution",
+        "durationMin": 45,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Outcome-Driven Roadmaps & Stakeholder Alignment\" inside Product Strategy & SaaS Metrics. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  },
+  {
+    "id": "sql-database-design",
+    "title": "SQL Mastery & Relational Database Design",
+    "subtitle": "Write expressive analytical queries, model normalized schemas, optimize indexes, and handle transactions.",
+    "category": "Data Science",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "reviewsCount": 1290,
+    "studentsCount": 17600,
+    "durationHours": 11.5,
+    "price": 0,
+    "isFeatured": false,
+    "theme": "teal",
+    "icon": "Database",
+    "codeSnippet": "SELECT course_id, COUNT(*) FROM enrollments;",
+    "updatedAt": "2026-10-05",
+    "language": "English",
+    "instructor": {
+      "name": "Vikram Rao",
+      "role": "Database Architect",
+      "initials": "VR",
+      "bio": "Specializes in PostgreSQL performance tuning and analytical warehousing."
+    },
+    "skills": [
+      "Joins & CTEs",
+      "Window Functions",
+      "Schema Normalization",
+      "Indexing",
+      "Query Tuning"
+    ],
+    "prerequisites": [
+      "Basic understanding of tables, rows, and data types"
+    ],
+    "lessons": [
+      {
+        "id": "s-1",
+        "title": "Relational Modeling & Normalization (1NF–3NF)",
+        "module": "Module 1: Modeling",
+        "durationMin": 55,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Relational Modeling & Normalization (1NF–3NF)\" inside SQL Mastery & Relational Database Design. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "s-2",
+        "title": "Core Queries, Joins & Aggregations",
+        "module": "Module 1: Modeling",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Core Queries, Joins & Aggregations\" inside SQL Mastery & Relational Database Design. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "s-3",
+        "title": "Subqueries & Common Table Expressions (CTEs)",
+        "module": "Module 2: Analytics SQL",
+        "durationMin": 60,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Subqueries & Common Table Expressions (CTEs)\" inside SQL Mastery & Relational Database Design. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "s-4",
+        "title": "Window Functions for Rankings & Running Totals",
+        "module": "Module 2: Analytics SQL",
+        "durationMin": 70,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Window Functions for Rankings & Running Totals\" inside SQL Mastery & Relational Database Design. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "s-5",
+        "title": "Indexes, Execution Plans & Query Tuning",
+        "module": "Module 3: Performance",
+        "durationMin": 65,
+        "videoUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "fallbackVideoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Indexes, Execution Plans & Query Tuning\" inside SQL Mastery & Relational Database Design. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      },
+      {
+        "id": "s-6",
+        "title": "Transactions, Locks & Data Integrity",
+        "module": "Module 3: Performance",
+        "durationMin": 50,
+        "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "fallbackVideoUrl": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/360/Big_Buck_Bunny_360_10s_1MB.mp4",
+        "summary": "Explore practical concepts and guided walkthroughs for \"Transactions, Locks & Data Integrity\" inside SQL Mastery & Relational Database Design. Review the key patterns, test your understanding, and mark this lesson complete to update your course progress."
+      }
+    ]
+  }
+]
